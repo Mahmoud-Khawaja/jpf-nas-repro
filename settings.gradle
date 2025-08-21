@@ -1,0 +1,2 @@
+rootProject.name = 'jpf-nas-repro'
+include 'module-a', 'module-b', 'launcher'
